@@ -43,6 +43,8 @@ Either add the preset that comes in this repository (`Actition.adg`) or
 rename your Audio Effect Rack to "Actition" or whichever name you set as
 the device name in the script. Make sure that you've enabled 10 Macros.
 
+![Screenshot of the Audio Effects Rack](https://raw.githubusercontent.com/dglava/actition-remote-script/refs/heads/master/screenshot.png)
+
 The buttons on your controller correspond to the Macros in the Audio
 Effects Rack (see screenshot). The 8 buttons are displayed in 2 rows.
 The 2 additional Macros to the right represent a connected expression
