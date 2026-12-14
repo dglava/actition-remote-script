@@ -18,9 +18,9 @@ of a device named "Actition".
 
 1. Copy the Actition folder to your `Ableton/User Library/Remote Scripts`
 2. Open the Ableton Live Settings
-2.1. Open "*Tempo & MIDI*"
-2.2. Choose "*Actition*" in the Control Surface drop-down menu.
-2.3. Add the Actition controller under Input/Output
+  1. Open "*Tempo & MIDI*"
+  2. Choose "*Actition*" in the Control Surface drop-down menu
+  3. Add the Actition controller under Input/Output
 
 ### How to use
 
